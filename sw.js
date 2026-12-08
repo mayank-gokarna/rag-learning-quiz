@@ -1,5 +1,5 @@
 // Caches the app so it works offline after the first visit.
-const CACHE = 'rag-quiz-v1';
+const CACHE = 'rag-quiz-v2';
 const FILES = ['./', 'index.html', 'rag-questions.js', 'manifest.json', 'icon.svg'];
 
 self.addEventListener('install', e => {

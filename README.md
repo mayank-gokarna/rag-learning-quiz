@@ -3,7 +3,13 @@
 A mobile-friendly quiz app for learning **Retrieval-Augmented Generation (RAG)** at an advanced, production level. It runs in your phone's browser and can be installed to your home screen (PWA). No build step and no dependencies.
 
 ## What's inside
-**RAG Advanced Assessment**: 50 scenario-based questions, ordered from fundamentals to production design:
+**Choose your difficulty first**: 150 RAG questions in three levels of 50:
+
+- 🟢 **Easy**: key terms and building blocks
+- 🟡 **Medium**: how things work, with practical scenarios
+- 🔴 **Difficult**: production design, security and troubleshooting
+
+Topics covered across the levels:
 
 | Topic | Covers |
 |---|---|
@@ -19,8 +25,8 @@ A mobile-friendly quiz app for learning **Retrieval-Augmented Generation (RAG)**
 | Advanced RAG | GraphRAG and global questions, agentic RAG, an end-to-end capstone design |
 
 - Single-answer, True/False and multi-select questions
-- A detailed explanation, DevOps analogy and key takeaway after every answer
-- No timer, and progress is saved so you can resume later
+- An explanation and key takeaway after every answer
+- No timer, and progress is saved so you can resume later or switch level
 - Results include per-topic scores, the topics to study next, and a readiness level
 - Dark mode, and it works offline after the first load
 
@@ -39,7 +45,7 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## Add or edit questions
-Questions live in `rag-questions.js`. Each one looks like this:
+Questions live in `rag-questions.js`, grouped under `easy`, `medium` and `difficult`. Add a question to the `questions` list of the right level. Each one looks like this:
 ```js
 {
   topic: "Retrieval", type: "multi",       // type: "mc" | "tf" | "multi"
